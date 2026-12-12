@@ -1,9 +1,0 @@
-.env
-.env.*
-!.env.example
-out/
-cache/
-broadcast/
-lib/
-.DS_Store
-ERC721-NFT-Assignment/
