@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+out/
+cache/
+broadcast/
+forge-cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
